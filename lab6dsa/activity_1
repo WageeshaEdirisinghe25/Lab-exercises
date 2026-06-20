@@ -1,0 +1,11 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+// a) Implement structure called node
+struct node {
+    int id;
+    char name[50];
+    struct node* next;
+};
+
